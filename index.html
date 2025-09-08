@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mistik 4-Digit — Auto Result</title>
+  <meta name="description" content="Generator 4 digit berbasis pola (shio, zodiak, numerologi, jam, tanggal) — auto jalan tanpa input." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🔢</text></svg>">
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <header class="container">
+    <h1>🔮 Mistik 4-Digit — Auto Result</h1>
+    <p class="subtitle">Tanpa input. Refresh halaman → sistem menghasilkan angka baru sesuai pola <strong>shio, zodiak, numerologi, jam, tanggal</strong>. Hasil tersimpan di perangkat kamu (LocalStorage).</p>
+  </header>
+
+  <main class="container card">
+    <div class="controls">
+      <button id="btnClear" class="btn danger">Hapus Semua</button>
+      <button id="btnGenerate" class="btn">Generate Sekarang</button>
+      <span class="note">Zona waktu mengacu ke perangkat kamu.</span>
+    </div>
+
+    <div class="stats" id="stats"></div>
+
+    <div class="table-wrap">
+      <table id="resultTable">
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>Waktu</th>
+            <th>Tanggal</th>
+            <th>Mode Jam</th>
+            <th>Zodiak</th>
+            <th>Shio</th>
+            <th>Numerologi</th>
+            <th>Hasil (4-digit)</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </main>
+
+  <footer class="container foot">
+    <p>© <span id="year"></span> Mistik 4-Digit. Disimpan lokal — aman & privat.</p>
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>
